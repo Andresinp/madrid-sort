@@ -113,7 +113,7 @@
   // Key in places-key.js (window.ATH_GKEY), locked to this site and to Places API (New). A place's photo list is free
   // (Place Details "IDs only"); each image shown counts towards the free monthly allowance. An image is requested only
   // when its slide is on screen; G_DAY caps images per day on this device; the real ceiling is the daily quota in Google Cloud.
-  var G_DAY = 150, G_W = 600;   // 600 px: sharp on a phone card, about half the bytes of 720
+  var G_DAY = 500, G_W = 600;   // 600 px: sharp on a phone card, about half the bytes of 720
   function gURL(name) { return 'https://places.googleapis.com/v1/' + name + '/media?maxWidthPx=' + G_W + '&key=' + window.ATH_GKEY; }
   function gBudget(take) {
     var k = 'gph-' + new Date().toISOString().slice(0, 10), n = G_DAY;
